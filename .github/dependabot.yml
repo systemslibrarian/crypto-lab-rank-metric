@@ -11,3 +11,12 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    groups:
+      # github/codeql-action's sub-actions must all be on the same release:
+      # `init` stamps its version into the config file and `analyze` refuses a
+      # config written by a different version. Ungrouped, Dependabot opened one
+      # PR per sub-action, v4.39.5 landed for `analyze` while `init` stayed on
+      # v4.39.4, and CodeQL broke on 2026-12-01. One PR for all of them.
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"

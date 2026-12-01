@@ -20,13 +20,21 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
+      # EVERY github/codeql-action STEP MUST BE THE SAME RELEASE. `init` writes a
+      # config file stamped with its own version and `analyze` refuses to read a
+      # config from a different one. On 2026-12-01 Dependabot bumped `analyze`
+      # to v4.39.5 and left `init` at v4.39.4, and the run failed with "Loaded a
+      # configuration file for version '4.39.4', but running version '4.39.5'".
+      # The comments carry the exact patch version, not a bare `# v4`, so the
+      # next mismatch is visible in the diff rather than only in a failed run;
+      # .github/dependabot.yml groups these two so they move together.
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4
+        uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           languages: javascript-typescript
           queries: security-and-quality
 
       - name: Perform CodeQL analysis
-        uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4
+        uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           category: /language:javascript-typescript
