@@ -83,3 +83,23 @@ test("forced colors and reduced motion preserve controls and reflow", async ({ p
   await expectNoAxeViolations(page);
   await expectNoOverflow(page);
 });
+
+test("named scrolling regions retain keyboard focus and their table semantics", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 800 });
+  await page.goto("./");
+  for (const name of [
+    "Binary matrix, scrollable if needed",
+    "Generator matrix, scrollable if needed",
+    "Family boundary table, scrollable if needed",
+  ]) {
+    const region = page.getByRole("region", { name, exact: true });
+    await expect(region.getByRole("table")).toBeVisible();
+    await region.focus();
+    await expect(region).toBeFocused();
+  }
+  const generator = page.getByRole("region", { name: "Generator matrix, scrollable if needed" });
+  await expect(generator.locator("caption")).toHaveText("Rows are evaluations of x and x²");
+  await expect(page.getByRole("group", { name: "Code parameters" })).toBeVisible();
+});

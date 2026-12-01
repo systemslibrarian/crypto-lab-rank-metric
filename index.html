@@ -70,7 +70,12 @@
                 <dd id="rank-weight"></dd>
               </div>
             </dl>
-            <div class="table-scroll" tabindex="0" aria-label="Binary matrix, scrollable if needed">
+            <div
+              class="table-scroll"
+              role="region"
+              tabindex="0"
+              aria-label="Binary matrix, scrollable if needed"
+            >
               <table>
                 <caption>
                   Binary coordinates; rows follow basis order 1, α, α², α³
@@ -103,7 +108,7 @@
           distance and count words of each rank.
         </p>
 
-        <div class="parameter-strip" aria-label="Code parameters">
+        <div class="parameter-strip" role="group" aria-label="Code parameters">
           <div><span>Length</span><strong data-code-n>4</strong></div>
           <div><span>Dimension</span><strong data-code-k>2</strong></div>
           <div><span>Minimum rank distance</span><strong data-code-d></strong></div>
@@ -115,6 +120,7 @@
             <h3>Generator matrix over GF(16)</h3>
             <div
               class="table-scroll"
+              role="region"
               tabindex="0"
               aria-label="Generator matrix, scrollable if needed"
             >
@@ -242,6 +248,7 @@
         <h2 id="boundary-title">Code family is not deployment status</h2>
         <div
           class="table-scroll"
+          role="region"
           tabindex="0"
           aria-label="Family boundary table, scrollable if needed"
         >
