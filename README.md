@@ -88,3 +88,23 @@ result states, 320/380/1280-pixel reflow, forced colors, and reduced motion. The
 first requires a clean unmodified baseline, applies one named defect at a time, and verifies exact
 source restoration plus a clean restored baseline. See [EVIDENCE.md](EVIDENCE.md) for the evidence
 map.
+
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+- **Gabidulin code construction.** E. M. Gabidulin. Theory of Codes with Maximum Rank Distance.
+  Problems of Information Transmission 21(1), 1985, pp. 1–12 (English translation).
+  [Official journal record](https://www.mathnet.ru/eng/ppi967). The English translation is pp. 1–12;
+  the original Russian article is pp. 3–16. The bounded browser lesson is separately documented.
+- **Rank-metric coding foundations.** Ph. Delsarte. Bilinear forms over a finite field, with
+  applications to coding theory. Journal of Combinatorial Theory, Series A 25(3), 1978, pp. 226–241.
+  [doi:10.1016/0097-3165(78)90015-8](<https://doi.org/10.1016/0097-3165(78)90015-8>). Original
+  coding-theory reference for the rank-metric setting.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list share `src/reading.json`. Run `npm run reading:write` in the application
+directory after editing it; the build runs `npm run reading:check`.
+[The verification record](docs/doi-verification.json) records bibliographic metadata and editions.
+Existing cryptographic code and dated research claims are unchanged.

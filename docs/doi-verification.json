@@ -1,0 +1,38 @@
+{
+  "checkedUtc": "2026-12-21T11:48:22.798357+00:00",
+  "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
+  "records": [
+    {
+      "catalogId": null,
+      "doi": "10.1016/0097-3165(78)90015-8",
+      "crossrefDoi": "10.1016/0097-3165(78)90015-8",
+      "title": "Bilinear forms over a finite field, with applications to coding theory",
+      "authors": ["Ph. Delsarte"],
+      "crossrefAuthors": ["Ph Delsarte"],
+      "year": 1978,
+      "publisher": "Elsevier BV",
+      "venue": "Journal of Combinatorial Theory, Series A",
+      "crossrefPages": "226-241",
+      "officialSource": "https://www.sciencedirect.com/science/article/pii/0097316578900158",
+      "crossrefSource": "https://api.crossref.org/works/10.1016/0097-3165(78)90015-8",
+      "editionNote": "Bibliographic reference for rank-metric coding foundations only; no new decoding algorithms, cryptanalytic applications or hardness claims are reviewed.",
+      "catalogIdentityStatus": "Unresolved after bounded exact DOI search; no absence or file-equivalence claim."
+    }
+  ],
+  "otherReferences": [
+    {
+      "label": "Gabidulin code construction",
+      "citation": "E. M. Gabidulin. Theory of Codes with Maximum Rank Distance. Problems of Information Transmission 21(1), 1985, pp. 1–12 (English translation).",
+      "doi": null,
+      "catalogId": null,
+      "checkedUtc": "2026-12-21",
+      "officialSource": "https://www.mathnet.ru/eng/ppi967",
+      "linkLabel": "Official journal record",
+      "noDoiReason": "The consulted official journal record does not list a DOI. Catalog identity remains unresolved after bounded title searches; no absence claim is made.",
+      "note": "The English translation is pp. 1–12; the original Russian article is pp. 3–16. The bounded browser lesson is separately documented.",
+      "title": "Theory of Codes with Maximum Rank Distance",
+      "authors": ["E. M. Gabidulin"],
+      "year": 1985
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "label": "Gabidulin code construction",
+    "citation": "E. M. Gabidulin. Theory of Codes with Maximum Rank Distance. Problems of Information Transmission 21(1), 1985, pp. 1–12 (English translation).",
+    "doi": null,
+    "catalogId": null,
+    "checkedUtc": "2026-12-21",
+    "officialSource": "https://www.mathnet.ru/eng/ppi967",
+    "linkLabel": "Official journal record",
+    "noDoiReason": "The consulted official journal record does not list a DOI. Catalog identity remains unresolved after bounded title searches; no absence claim is made.",
+    "note": "The English translation is pp. 1–12; the original Russian article is pp. 3–16. The bounded browser lesson is separately documented."
+  },
+  {
+    "label": "Rank-metric coding foundations",
+    "citation": "Ph. Delsarte. Bilinear forms over a finite field, with applications to coding theory. Journal of Combinatorial Theory, Series A 25(3), 1978, pp. 226–241.",
+    "doi": "10.1016/0097-3165(78)90015-8",
+    "catalogId": null,
+    "checkedUtc": "2026-12-21",
+    "note": "Original coding-theory reference for the rank-metric setting."
+  }
+]
