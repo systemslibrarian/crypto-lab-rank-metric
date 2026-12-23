@@ -11,29 +11,112 @@
     <title>Rank Metric Lab · Crypto Lab</title>
   </head>
   <body>
-    <a class="skip-link" href="#main-content">Skip to lesson</a>
+    <!-- The Crypto Lab top bar, as in the other labs; Prettier leaves its three parts as written. -->
+    <!-- prettier-ignore -->
+    <style>
+      .cl-topbar{
+        --cl-ink:color-mix(in srgb,var(--accent,#35d6bb) 60%,#eafff8);
+        display:flex;align-items:center;justify-content:space-between;gap:1rem;
+        padding:.7rem clamp(.9rem,3vw,2rem);background:#0b1512;
+        border-bottom:1px solid color-mix(in srgb,var(--accent,#35d6bb) 22%,transparent);
+        font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+        position:sticky;top:0;z-index:1000;
+      }
+      .cl-brand{display:flex;align-items:center;gap:.8rem;text-decoration:none}
+      .cl-badge{flex:0 0 auto;display:grid;place-items:center;width:40px;height:40px;border:1.5px solid var(--accent,#35d6bb);border-radius:10px;color:var(--cl-ink);font-weight:700;font-size:.95rem;letter-spacing:.05em}
+      .cl-brand-text{display:flex;flex-direction:column;line-height:1.15}
+      .cl-title{color:#eafff8;font-weight:700;font-size:1.05rem;letter-spacing:.12em}
+      .cl-sub{color:#5e8b80;font-size:.72rem;letter-spacing:.04em}
+      .cl-actions{display:flex;align-items:center;gap:.5rem}
+      .cl-btn{display:inline-flex;align-items:center;gap:.4rem;padding:.5rem .85rem;border-radius:10px;border:1px solid color-mix(in srgb,var(--cl-ink) 70%,transparent);background:transparent;color:var(--cl-ink);cursor:pointer;font:inherit;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;transition:background .15s,border-color .15s,color .15s}
+      .cl-btn:hover{background:color-mix(in srgb,var(--accent,#35d6bb) 14%,transparent);border-color:var(--accent,#35d6bb);color:#eafff8}
+      .cl-btn svg{width:15px;height:15px}
+      .cl-icon{padding:.5rem .6rem;font-size:.95rem}
+      .cl-skip-link{position:absolute;left:.5rem;top:-3rem;z-index:1001;padding:.55rem 1rem;border-radius:0 0 10px 10px;background:#eafff8;color:#0b1512;font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;font-weight:700;font-size:.8rem;letter-spacing:.04em;text-decoration:none;transition:top .15s ease}
+      .cl-skip-link:focus{top:0;outline:2px solid var(--accent,#35d6bb);outline-offset:2px}
+      body :is(#theme-toggle,#themeToggle,.theme-toggle,.theme-toggle-btn,[data-theme-toggle]){display:none!important}
+      @media(max-width:560px){.cl-sub{display:none}.cl-btn span{display:none}.cl-btn svg{margin:0}}
+      @media(pointer:coarse){.cl-btn,.cl-icon{min-height:44px}}
+      @media(pointer:coarse) and (min-width:380px){.cl-btn,.cl-icon{min-width:44px}}
+    </style>
+    <a class="cl-skip-link" href="#main-content">Skip to lesson</a>
+    <!-- prettier-ignore -->
+    <header class="cl-topbar" role="banner" aria-label="Crypto Lab">
+      <a class="cl-brand" href="https://crypto-lab.systemslibrarian.dev/">
+        <span class="cl-badge">CL</span>
+        <span class="cl-brand-text">
+          <span class="cl-title">CRYPTO LAB</span>
+          <span class="cl-sub">systemslibrarian.dev</span>
+        </span>
+      </a>
+      <nav class="cl-actions" aria-label="Crypto Lab navigation">
+        <a class="cl-btn" href="https://crypto-lab.systemslibrarian.dev/" aria-label="Crypto Lab menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <span>Menu</span>
+        </a>
+        <a class="cl-btn" href="https://github.com/systemslibrarian/crypto-lab-rank-metric" target="_blank" rel="noopener" aria-label="View this project on GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7 0-.7 0-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 5 18.3 5.3 18.3 5.3c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </nav>
+    </header>
+    <!-- prettier-ignore -->
+    <script>
+      (function () {
+        function dedupeBanner() {
+          var bar = document.querySelector('.cl-topbar');
+          if (!bar) return;
+          document.querySelectorAll('[role="banner"]').forEach(function (element) {
+            if (element !== bar) element.setAttribute('role', 'group');
+          });
+          Array.prototype.forEach.call(document.querySelectorAll('header'), function (element) {
+            if (element === bar || element.hasAttribute('role')) return;
+            if (element.closest('main, article, aside, nav, section')) return;
+            element.setAttribute('role', 'group');
+          });
+        }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', dedupeBanner);
+        else dedupeBanner();
+      })();
+    </script>
 
-    <header class="site-header">
-      <div class="header-inner">
-        <p class="eyebrow">
-          <a href="https://crypto-lab.systemslibrarian.dev/">Crypto Lab</a> · S10
-        </p>
-        <h1>Rank Metric Lab</h1>
-        <p class="lede">
+    <!-- The content column: the hero, the exhibit strip, <main>, then Further reading and Related
+       demos (written by scripts/reading-sync.mjs, npm run reading:write), then the verse. Prettier
+       leaves this block as written, so npm run reading:check and format:check agree. -->
+    <!-- prettier-ignore -->
+    <div id="app" class="page-column">
+    <div class="cl-hero">
+      <div class="cl-hero-main">
+        <h1 class="cl-hero-title">Rank Metric Lab</h1>
+        <p class="cl-hero-sub">Rank-metric codes · Gabidulin [4, 2, 3] · GF(16)</p>
+        <p class="cl-hero-desc">
           Turn extension-field symbols into a binary matrix, measure rank, and test the exact
           decoding boundary of a small Gabidulin code.
         </p>
         <p class="scope-marker">
           <strong>Not a cryptosystem.</strong> This lesson implements code mathematics only.
         </p>
-        <nav aria-label="Lesson sections">
-          <a href="#metric">Two weights</a>
-          <a href="#code">MRD census</a>
-          <a href="#decoder">Decoder</a>
-          <a href="#boundary">Security boundary</a>
-        </nav>
       </div>
-    </header>
+      <aside class="cl-hero-why" aria-label="Why it matters">
+        <span class="cl-hero-why-label">WHY IT MATTERS</span>
+        <p class="cl-hero-why-text">
+          Rank-metric codes can give post-quantum encryption smaller public keys, and Gabidulin
+          codes sit inside GPT, Faure–Loidreau and RQC. A code's distance guarantee is not a
+          security proof: published attacks recover Faure–Loidreau keys, and NIST IR 8309 records
+          that RQC's Round-2 parameter sets were reduced below 128-bit security. Knowing exactly
+          what the code promises, and where its decoder stops, is how you read those results.
+        </p>
+      </aside>
+    </div>
+
+    <nav class="exhibit-strip" aria-label="Exhibits">
+      <ol role="list">
+        <li><a class="exhibit-strip-item" href="#metric"><span class="exhibit-strip-num" aria-hidden="true">01</span> Two weights</a></li>
+        <li><a class="exhibit-strip-item" href="#code"><span class="exhibit-strip-num" aria-hidden="true">02</span> MRD census</a></li>
+        <li><a class="exhibit-strip-item" href="#decoder"><span class="exhibit-strip-num" aria-hidden="true">03</span> Decoder</a></li>
+        <li><a class="exhibit-strip-item" href="#boundary"><span class="exhibit-strip-num" aria-hidden="true">04</span> Security boundary</a></li>
+      </ol>
+    </nav>
 
     <main id="main-content" tabindex="-1">
       <section id="metric" aria-labelledby="metric-title">
@@ -385,9 +468,11 @@
 
 <!-- END GENERATED RELATED DEMOS -->
 
-    <footer>
-      <p>Crypto Lab · Bounded computations, inspectable claims.</p>
+    <footer class="scripture-footer">
+      <p class="footer-links">Crypto Lab · Bounded computations, inspectable claims.</p>
+      <p>So whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31</p>
     </footer>
+    </div>
 
     <script type="module" src="/src/main.ts"></script>
   </body>

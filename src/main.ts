@@ -15,6 +15,7 @@ import {
 } from "./rank/gabidulin";
 import { hammingWeight, rankWeight, vectorToBinaryMatrix } from "./rank/matrix";
 import { ERROR_SCENARIOS, formatVector, runScenario, type ScenarioName } from "./rank/scenarios";
+import { mountExhibitStrip } from "./exhibit-strip";
 
 function elementById<T extends HTMLElement>(id: string): T {
   const element = document.getElementById(id);
@@ -259,6 +260,7 @@ elementById<HTMLButtonElement>("census-button").addEventListener("click", () => 
 renderMetric();
 renderCodeCensus();
 renderDecoder();
+mountExhibitStrip();
 
 // Keep this declared relation visible to claim tests without substituting it for computation.
 document.documentElement.dataset.evaluationVector = EVALUATION_VECTOR.join(",");
