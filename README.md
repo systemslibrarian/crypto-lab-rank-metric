@@ -91,20 +91,38 @@ map.
 
 ## Further reading
 
+<!-- prettier-ignore-start -->
 <!-- BEGIN GENERATED FURTHER READING -->
 
-- **Gabidulin code construction.** E. M. Gabidulin. Theory of Codes with Maximum Rank Distance.
-  Problems of Information Transmission 21(1), 1985, pp. 1–12 (English translation).
-  [Official journal record](https://www.mathnet.ru/eng/ppi967). The English translation is pp. 1–12;
-  the original Russian article is pp. 3–16. The bounded browser lesson is separately documented.
-- **Rank-metric coding foundations.** Ph. Delsarte. Bilinear forms over a finite field, with
-  applications to coding theory. Journal of Combinatorial Theory, Series A 25(3), 1978, pp. 226–241.
-  [doi:10.1016/0097-3165(78)90015-8](<https://doi.org/10.1016/0097-3165(78)90015-8>). Original
-  coding-theory reference for the rank-metric setting.
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
+- **Gabidulin code construction.** E. M. Gabidulin. Theory of Codes with Maximum Rank Distance. Problems of Information Transmission 21(1), 1985, pp. 1–12 (English translation). [Official journal record](https://www.mathnet.ru/eng/ppi967). The English translation is pp. 1–12; the original Russian article is pp. 3–16. The bounded browser lesson is separately documented.
+- **Rank-metric coding foundations.** Ph. Delsarte. Bilinear forms over a finite field, with applications to coding theory. Journal of Combinatorial Theory, Series A 25(3), 1978, pp. 226–241. [doi:10.1016/0097-3165(78)90015-8](https://doi.org/10.1016/0097-3165(78)90015-8). Original coding-theory reference for the rank-metric setting.
+- **GPT public-key cryptosystem.** E. M. Gabidulin, A. V. Paramonov, O. V. Tretjakov. Ideals over a Non-Commutative Ring and their Application in Cryptology. Advances in Cryptology – EUROCRYPT '91, 1991, pp. 482–489. [doi:10.1007/3-540-46416-6_41](https://doi.org/10.1007/3-540-46416-6_41). The EUROCRYPT '91 paper whose three authors give their initials to GPT, the rank-code public-key cryptosystem the boundary table names.
+- **Structural attacks on Gabidulin-code cryptosystems.** R. Overbeck. Structural Attacks for Public Key Cryptosystems based on Gabidulin Codes. Journal of Cryptology 21(2), 2008, pp. 280–301. [doi:10.1007/s00145-007-9003-9](https://doi.org/10.1007/s00145-007-9003-9). Structural attacks on public-key cryptosystems built on Gabidulin codes, the kind of published attack the boundary table says must be assessed per construction.
+- **Key recovery on the Faure–Loidreau scheme.** P. Gaborit, A. Otmani, H. Talé Kalachi. Polynomial-time key recovery attack on the Faure–Loidreau scheme based on Gabidulin codes. Designs, Codes and Cryptography 86(7), 2018, pp. 1391–1403. [doi:10.1007/s10623-017-0402-0](https://doi.org/10.1007/s10623-017-0402-0). A polynomial-time key-recovery attack on the Faure–Loidreau scheme; it is the journal version of arXiv:1606.07760, which the lab cites for the rank weight and the Gabidulin generator form.
+- **Algebraic attack on rank-metric cryptosystems.** M. Bardet, P. Briaud, M. Bros, P. Gaborit, V. Neiger, O. Ruatta, J.-P. Tillich. An Algebraic Attack on Rank Metric Code-Based Cryptosystems. Advances in Cryptology – EUROCRYPT 2020, LNCS 12107, 2020, pp. 64–93. [doi:10.1007/978-3-030-45727-3_3](https://doi.org/10.1007/978-3-030-45727-3_3). An algebraic attack on rank-metric code-based cryptosystems; read it beside NIST IR 8309, which records an algebraic break of RQC's Round-2 parameter sets.
+- **RQC status in the NIST process.** G. Alagic, J. Alperin-Sheriff, D. Apon, et al. Status Report on the Second Round of the NIST Post-Quantum Cryptography Standardization Process. NIST IR 8309, 2020. [doi:10.6028/NIST.IR.8309](https://doi.org/10.6028/NIST.IR.8309). Section 3.16 records the cryptanalysis of RQC's Round-2 parameter sets and that RQC did not advance, the status the boundary table reports.
+- **Survey of rank-metric codes.** H. Bartz, L. Holzbaur, H. Liu, S. Puchinger, J. Renner, A. Wachter-Zeh. Rank-Metric Codes and Their Applications. Foundations and Trends in Communications and Information Theory 19(3), 2022, pp. 391–546. [doi:10.1561/0100000119](https://doi.org/10.1561/0100000119). A survey that introduces rank-metric codes and their main applications, including code-based cryptography, where the hardness of generic rank decoding can give smaller public keys.
 
 <!-- END GENERATED FURTHER READING -->
+<!-- prettier-ignore-end -->
 
-The page and this list share `src/reading.json`. Run `npm run reading:write` in the application
-directory after editing it; the build runs `npm run reading:check`.
-[The verification record](docs/doi-verification.json) records bibliographic metadata and editions.
-Existing cryptographic code and dated research claims are unchanged.
+## Related demos
+
+<!-- prettier-ignore-start -->
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [McEliece Gate](https://systemslibrarian.github.io/crypto-lab-mceliece-gate/)
+- [HQC Vault](https://systemslibrarian.github.io/crypto-lab-hqc-vault/)
+- [BIKE Vault](https://systemslibrarian.github.io/crypto-lab-bike-vault/)
+- [Syndrome Drain](https://systemslibrarian.github.io/crypto-lab-syndrome-drain/)
+- [PQ Families](https://systemslibrarian.github.io/crypto-lab-pq-families/)
+
+<!-- END GENERATED RELATED DEMOS -->
+<!-- prettier-ignore-end -->
+
+The page and these two lists share `src/reading.json` and `src/related.json`. Run
+`npm run reading:write` in the application directory after editing either; the build runs
+`npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic
+metadata and editions. Existing cryptographic code and dated research claims are unchanged.

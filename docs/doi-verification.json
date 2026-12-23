@@ -17,6 +17,120 @@
       "crossrefSource": "https://api.crossref.org/works/10.1016/0097-3165(78)90015-8",
       "editionNote": "Bibliographic reference for rank-metric coding foundations only; no new decoding algorithms, cryptanalytic applications or hardness claims are reviewed.",
       "catalogIdentityStatus": "Unresolved after bounded exact DOI search; no absence or file-equivalence claim."
+    },
+    {
+      "doi": "10.1007/3-540-46416-6_41",
+      "title": "Ideals over a Non-Commutative Ring and their Application in Cryptology",
+      "authors": ["E. M. Gabidulin", "A. V. Paramonov", "O. V. Tretjakov"],
+      "year": 1991,
+      "venue": "Advances in Cryptology – EUROCRYPT '91",
+      "pages": "482–489",
+      "catalogId": "CM528",
+      "identityStatus": "OpenAlex title, DOI and first author match the Master Catalog row (1991). OpenAlex gives 2007, the date of the Springer eBook record for the 1991 proceedings; pages 482–489 match. OpenAlex has no abstract; the note keeps to the paper's identity as the origin of the GPT name and to the lab's boundary table.",
+      "citation": "E. M. Gabidulin, A. V. Paramonov, O. V. Tretjakov. Ideals over a Non-Commutative Ring and their Application in Cryptology. Advances in Cryptology – EUROCRYPT '91, 1991, pp. 482–489.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-46416-6_41"
+    },
+    {
+      "doi": "10.1007/s00145-007-9003-9",
+      "title": "Structural Attacks for Public Key Cryptosystems based on Gabidulin Codes",
+      "authors": ["R. Overbeck"],
+      "year": 2008,
+      "venue": "Journal of Cryptology",
+      "volume": "21",
+      "issue": "2",
+      "pages": "280–301",
+      "catalogId": "CL16462",
+      "identityStatus": "OpenAlex title, DOI and first author match the Master Catalog row (2008, the volume 21 issue 2 year; OpenAlex gives the 2007 online date). OpenAlex has no abstract; the note keeps to the title and to the lab's boundary table.",
+      "citation": "R. Overbeck. Structural Attacks for Public Key Cryptosystems based on Gabidulin Codes. Journal of Cryptology 21(2), 2008, pp. 280–301.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/s00145-007-9003-9"
+    },
+    {
+      "doi": "10.1007/s10623-017-0402-0",
+      "title": "Polynomial-time key recovery attack on the Faure–Loidreau scheme based on Gabidulin codes",
+      "authors": ["Philippe Gaborit", "Ayoub Otmani", "Hervé Talé Kalachi"],
+      "year": 2018,
+      "venue": "Designs, Codes and Cryptography",
+      "volume": "86",
+      "issue": "7",
+      "pages": "1391–1403",
+      "catalogId": "ARX-1606.07760v2",
+      "identityStatus": "The Master Catalog row holds the arXiv version (10.48550/arxiv.1606.07760, 2017); OpenAlex resolves that arXiv DOI to this journal record (same work, arXiv id 1606.07760 in its ids), with the same title and first author and online date 2017-08-18. The published DOI is used. OpenAlex has no abstract; the note keeps to the title and to the lab's own use of arXiv:1606.07760 (docs/design-record.md).",
+      "citation": "P. Gaborit, A. Otmani, H. Talé Kalachi. Polynomial-time key recovery attack on the Faure–Loidreau scheme based on Gabidulin codes. Designs, Codes and Cryptography 86(7), 2018, pp. 1391–1403.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/s10623-017-0402-0"
+    },
+    {
+      "doi": "10.1007/978-3-030-45727-3_3",
+      "title": "An Algebraic Attack on Rank Metric Code-Based Cryptosystems",
+      "authors": [
+        "Magali Bardet",
+        "Pierre Briaud",
+        "Maxime Bros",
+        "Philippe Gaborit",
+        "Vincent Neiger",
+        "Olivier Ruatta",
+        "Jean-Pierre Tillich"
+      ],
+      "year": 2020,
+      "venue": "Advances in Cryptology – EUROCRYPT 2020",
+      "volume": "LNCS 12107",
+      "pages": "64–93",
+      "catalogId": "ARX-1910.00810v2",
+      "identityStatus": "OpenAlex title, DOI, year 2020 and first author match the Master Catalog row. OpenAlex has no abstract; the note keeps to the title and to NIST IR 8309 section 3.16 as the lab's design record summarises it.",
+      "citation": "M. Bardet, P. Briaud, M. Bros, P. Gaborit, V. Neiger, O. Ruatta, J.-P. Tillich. An Algebraic Attack on Rank Metric Code-Based Cryptosystems. Advances in Cryptology – EUROCRYPT 2020, LNCS 12107, 2020, pp. 64–93.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-3-030-45727-3_3"
+    },
+    {
+      "doi": "10.6028/NIST.IR.8309",
+      "title": "Status Report on the Second Round of the NIST Post-Quantum Cryptography Standardization Process",
+      "authors": [
+        "Gorjan Alagic",
+        "Jacob Alperin-Sheriff",
+        "Daniel Apon",
+        "David Cooper",
+        "Quynh Dang",
+        "John Kelsey",
+        "Yi-Kai Liu",
+        "Carl Miller",
+        "Dustin Moody",
+        "Rene Peralta",
+        "Ray Perlner",
+        "Angela Robinson",
+        "Daniel Smith-Tone"
+      ],
+      "year": 2020,
+      "publisher": "National Institute of Standards and Technology",
+      "venue": "NIST IR 8309",
+      "catalogId": "CL11462",
+      "identityStatus": "OpenAlex title, DOI and year 2020 match the Master Catalog row (catalog title abbreviates post-quantum cryptography as PQC). The catalog lists Gorjan Alagic first, as the report does; OpenAlex lists the same thirteen authors in another order. The OpenAlex abstract is NIST's standard ITL boilerplate; the note keeps to section 3.16 as the lab already cites it (README, docs/design-record.md).",
+      "citation": "G. Alagic, J. Alperin-Sheriff, D. Apon, et al. Status Report on the Second Round of the NIST Post-Quantum Cryptography Standardization Process. NIST IR 8309, 2020.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.6028/NIST.IR.8309"
+    },
+    {
+      "doi": "10.1561/0100000119",
+      "title": "Rank-Metric Codes and Their Applications",
+      "authors": [
+        "Hannes Bartz",
+        "Lukas Holzbaur",
+        "Hedongliang Liu",
+        "Sven Puchinger",
+        "Julian Renner",
+        "Antonia Wachter-Zeh"
+      ],
+      "year": 2022,
+      "venue": "Foundations and Trends in Communications and Information Theory",
+      "volume": "19",
+      "issue": "3",
+      "pages": "391–546",
+      "catalogId": "ARX-2203.12384v1",
+      "identityStatus": "The Master Catalog row holds the arXiv version (10.48550/arxiv.2203.12384, 2022); OpenAlex resolves that arXiv DOI to this published record with the same title, year 2022 and first author. The published DOI is used. The note follows the OpenAlex abstract.",
+      "citation": "H. Bartz, L. Holzbaur, H. Liu, S. Puchinger, J. Renner, A. Wachter-Zeh. Rank-Metric Codes and Their Applications. Foundations and Trends in Communications and Information Theory 19(3), 2022, pp. 391–546.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1561/0100000119"
     }
   ],
   "otherReferences": [
@@ -34,5 +148,7 @@
       "authors": ["E. M. Gabidulin"],
       "year": 1985
     }
-  ]
+  ],
+  "researchPassUtc": "2026-12-23",
+  "researchPassScope": "Research and attack papers added to Further reading, each checked against its OpenAlex record (title, year, first author) and the Master Catalog row; notes limited to the OpenAlex abstract, or to the title and the lab's own text where OpenAlex has no abstract."
 }

@@ -4,3 +4,5 @@ node_modules/
 AGENTS.md
 playwright-report/
 test-results/
+# The shared Further reading generator, kept byte-identical with the other Crypto Lab labs.
+scripts/reading-sync.mjs

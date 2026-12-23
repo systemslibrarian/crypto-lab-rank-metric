@@ -17,5 +17,53 @@
     "catalogId": null,
     "checkedUtc": "2026-12-21",
     "note": "Original coding-theory reference for the rank-metric setting."
+  },
+  {
+    "label": "GPT public-key cryptosystem",
+    "citation": "E. M. Gabidulin, A. V. Paramonov, O. V. Tretjakov. Ideals over a Non-Commutative Ring and their Application in Cryptology. Advances in Cryptology – EUROCRYPT '91, 1991, pp. 482–489.",
+    "doi": "10.1007/3-540-46416-6_41",
+    "catalogId": "CM528",
+    "checkedUtc": "2026-12-23",
+    "note": "The EUROCRYPT '91 paper whose three authors give their initials to GPT, the rank-code public-key cryptosystem the boundary table names."
+  },
+  {
+    "label": "Structural attacks on Gabidulin-code cryptosystems",
+    "citation": "R. Overbeck. Structural Attacks for Public Key Cryptosystems based on Gabidulin Codes. Journal of Cryptology 21(2), 2008, pp. 280–301.",
+    "doi": "10.1007/s00145-007-9003-9",
+    "catalogId": "CL16462",
+    "checkedUtc": "2026-12-23",
+    "note": "Structural attacks on public-key cryptosystems built on Gabidulin codes, the kind of published attack the boundary table says must be assessed per construction."
+  },
+  {
+    "label": "Key recovery on the Faure–Loidreau scheme",
+    "citation": "P. Gaborit, A. Otmani, H. Talé Kalachi. Polynomial-time key recovery attack on the Faure–Loidreau scheme based on Gabidulin codes. Designs, Codes and Cryptography 86(7), 2018, pp. 1391–1403.",
+    "doi": "10.1007/s10623-017-0402-0",
+    "catalogId": "ARX-1606.07760v2",
+    "checkedUtc": "2026-12-23",
+    "note": "A polynomial-time key-recovery attack on the Faure–Loidreau scheme; it is the journal version of arXiv:1606.07760, which the lab cites for the rank weight and the Gabidulin generator form."
+  },
+  {
+    "label": "Algebraic attack on rank-metric cryptosystems",
+    "citation": "M. Bardet, P. Briaud, M. Bros, P. Gaborit, V. Neiger, O. Ruatta, J.-P. Tillich. An Algebraic Attack on Rank Metric Code-Based Cryptosystems. Advances in Cryptology – EUROCRYPT 2020, LNCS 12107, 2020, pp. 64–93.",
+    "doi": "10.1007/978-3-030-45727-3_3",
+    "catalogId": "ARX-1910.00810v2",
+    "checkedUtc": "2026-12-23",
+    "note": "An algebraic attack on rank-metric code-based cryptosystems; read it beside NIST IR 8309, which records an algebraic break of RQC's Round-2 parameter sets."
+  },
+  {
+    "label": "RQC status in the NIST process",
+    "citation": "G. Alagic, J. Alperin-Sheriff, D. Apon, et al. Status Report on the Second Round of the NIST Post-Quantum Cryptography Standardization Process. NIST IR 8309, 2020.",
+    "doi": "10.6028/NIST.IR.8309",
+    "catalogId": "CL11462",
+    "checkedUtc": "2026-12-23",
+    "note": "Section 3.16 records the cryptanalysis of RQC's Round-2 parameter sets and that RQC did not advance, the status the boundary table reports."
+  },
+  {
+    "label": "Survey of rank-metric codes",
+    "citation": "H. Bartz, L. Holzbaur, H. Liu, S. Puchinger, J. Renner, A. Wachter-Zeh. Rank-Metric Codes and Their Applications. Foundations and Trends in Communications and Information Theory 19(3), 2022, pp. 391–546.",
+    "doi": "10.1561/0100000119",
+    "catalogId": "ARX-2203.12384v1",
+    "checkedUtc": "2026-12-23",
+    "note": "A survey that introduces rank-metric codes and their main applications, including code-based cryptography, where the hardness of generic rank decoding can give smaller public keys."
   }
 ]
